@@ -1,0 +1,14 @@
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\GesttioneFile02.GeneratedMSBuildEditorConfig.editorconfig
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\GesttioneFile02.AssemblyInfoInputs.cache
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\GesttioneFile02.AssemblyInfo.cs
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\GesttioneFile02.csproj.CoreCompileInputs.cache
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\bin\Debug\net8.0\GesttioneFile02.exe
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\bin\Debug\net8.0\GesttioneFile02.deps.json
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\bin\Debug\net8.0\GesttioneFile02.runtimeconfig.json
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\bin\Debug\net8.0\GesttioneFile02.dll
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\bin\Debug\net8.0\GesttioneFile02.pdb
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\GesttioneFile02.dll
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\refint\GesttioneFile02.dll
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\GesttioneFile02.pdb
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\GesttioneFile02.genruntimeconfig.cache
+F:\Progetti\CSharp\GesttioneFile02\GesttioneFile02\obj\Debug\net8.0\ref\GesttioneFile02.dll
